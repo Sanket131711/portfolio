@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sanket Shinde's personal portfolio website showcasing skills, projects, and contact information.">
+  <title>Sanket Shinde | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Sanket Shinde home">S<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a class="nav-contact" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE STUDENT</p>
+        <h1>Hello, I'm <span>Sanket Shinde</span></h1>
+        <h2> aspiring Software Developer</h2>
+        <p class="hero-text">I enjoy building useful web applications and learning how technology can solve real-world problems. I am exploring software development, backend technologies, and AI/ML.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#contact">Get in touch</a>
+        </div>
+        <div class="social-line">
+          <a href="https://github.com/Sanket131711" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <span aria-hidden="true">/</span>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative developer illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="avatar" role="img" aria-label="Initials S S">SS</div>
+          <p class="card-label">BUILD · LEARN · CREATE</p>
+          <div class="code-window">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <code><span>const</span> developer = {<br>&nbsp; name: <b>"Sanket"</b>,<br>&nbsp; passion: <b>"Building"</b>,<br>&nbsp; status: <b>"Learning"</b><br>};</code>
+          </div>
+        </div>
+        <span class="float-tag tag-code">{" }"}</span>
+        <span class="float-tag tag-html">HTML</span>
+        <span class="float-tag tag-js">JS</span>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Curious mind. <span>Practical builder.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>I am a Computer Science student at Vishwakarma Institute of Technology (VIT), Pune. I like understanding how things work and turning ideas into working projects.</p>
+            <p>My learning interests include Java development, web development, backend systems, Internet of Things, and artificial intelligence. I believe in learning by building, testing, and improving.</p>
+          </div>
+          <div class="education-card">
+            <span class="mini-icon" aria-hidden="true">⌘</span>
+            <div><p class="card-label">EDUCATION</p><h3>Vishwakarma Institute of Technology</h3><p>Computer Science · Pune, India</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Skills & <span>technologies</span></h2>
+        <p class="section-intro">Technologies I have studied and used in coursework and projects.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-symbol">C</span><h3>Programming</h3><p>C · C++ · Java · Python</p></article>
+        <article class="skill-card"><span class="skill-symbol">&lt;/&gt;</span><h3>Web Development</h3><p>HTML · CSS · JavaScript</p></article>
+        <article class="skill-card"><span class="skill-symbol">DB</span><h3>Backend & Database</h3><p>Node.js · MySQL · MongoDB</p></article>
+        <article class="skill-card"><span class="skill-symbol">AI</span><h3>Emerging Tech</h3><p>AI · Machine Learning · IoT</p></article>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Projects I've <span>worked on</span></h2>
+          <p class="section-intro">A selection of academic and learning projects. Update the links with your actual repositories before publishing.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top project-green"><span>01 / IoT</span><span aria-hidden="true">⌁</span></div>
+            <div class="project-body"><h3>Smart Gas Leakage Detection</h3><p>An IoT-based gas monitoring concept with sensor readings, alerts, and a dashboard for visualizing potential gas leakage.</p><div class="tags"><span>Arduino</span><span>Python</span><span>Flask</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-top project-blue"><span>02 / WEB</span><span aria-hidden="true">⌘</span></div>
+            <div class="project-body"><h3>Smart Farmer Spray Calculator</h3><p>A farmer-focused calculator concept to estimate pesticide and water requirements based on land area and crop details.</p><div class="tags"><span>HTML</span><span>CSS</span><span>Java</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-top project-purple"><span>03 / FULL STACK</span><span aria-hidden="true">▤</span></div>
+            <div class="project-body"><h3>Student Attendance System</h3><p>A web application project for managing student attendance and organizing student records.</p><div class="tags"><span>Node.js</span><span>MongoDB</span><span>React</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-top project-orange"><span>04 / SOFTWARE</span><span aria-hidden="true">₹</span></div>
+            <div class="project-body"><h3>Smart Banking System</h3><p>A learning project focused on basic banking operations and applying programming concepts to a practical scenario.</p><div class="tags"><span>Java</span><span>OOP</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-panel">
+        <div><p class="eyebrow">LET'S CONNECT</p><h2>Have an idea or opportunity?</h2><p>I'm open to learning, collaboration, and opportunities to grow as a developer.</p></div>
+        <div class="contact-actions">
+          <a class="button button-light" href="https://github.com/Sanket131711" target="_blank" rel="noopener noreferrer">Visit my GitHub ↗</a>
+          <a class="contact-email" href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><p>© <span id="year"></span> Sanket Shinde. Built with HTML, CSS & JavaScript.</p><a href="#home">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
